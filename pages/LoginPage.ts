@@ -15,7 +15,7 @@ export class LoginPage
         this.loginBtn=page.locator("//button[@type='submit' and text()='Log in']");
     }
 
-    async gotoLoginPage()
+    async gotoLoginPage()//navigate to login page
     {
         await this.page.goto("https://demo.nopcommerce.com/login?returnUrl=%2Fcomputers");
     }
